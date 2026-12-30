@@ -188,4 +188,4 @@ Open http://localhost:3000.
 
 ## Author
 
-Built by [Kushaagra Mishra](https://github.com/Kushaagra05).
+Built by [Kushagra Mishra](https://github.com/Kushaagra05).
